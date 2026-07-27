@@ -1,0 +1,14 @@
+# Root ignores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# React
+user-management/node_modules/
+user-management/dist/
+
+# Spring Boot
+usermanagement/target/
+usermanagement/.mvn/wrapper/maven-wrapper.jar
